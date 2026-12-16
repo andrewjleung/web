@@ -2,7 +2,7 @@
 title: "Doers"
 description: 'Alternatively, "Anxiety-Driven Development."'
 publishDate: "2026-07-31"
-live: true
+live: false
 ---
 
 Nearing the end of the week, I bear little resemblance to the bright-eyed, bushy-tailed, weekend-rested, pillar of productivity who, with great foresight, defrosted a bag of ground turkey on Sunday for dinner on Monday.
